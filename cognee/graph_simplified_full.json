@@ -1,0 +1,641 @@
+{
+  "nodes": [
+    {
+      "id": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "label": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "props": {
+        "name": "",
+        "type": "DocumentChunk",
+        "created_at": 1762422565916,
+        "updated_at": 1762422565916,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "text"
+          ]
+        },
+        "belongs_to_set": null,
+        "text": "\nGetBICName\nReturns the name of specified BIC or empty string, if the BIC is invalid. This function uses the BankDirectoryPlus or the BIC+IBAN directory or BIC directory whichever is available. If the directory is not available it returns null.\nSyntax\n\nGetBICName(String str1)\n\nCategory\n\nSwift\nUsage\n\nThe following formula code returns the name of BIC IRVTUS3NSTC.\n\ndef nameValue= GetBICName (\"IRVTUS3NSTC\");\nGetBICInfo\nReturns the BIC Info object (or null) for the given BIC. This function uses the BankDirectoryPlus or the BIC+IBAN directory or BIC directory whichever is available. If the directory is not available it returns null.\n\nSyntax\nGetBICInfo(String BIC);\n\nCategory\nSwift\n\n \n\nUsage\n\nThis is used for validation purpose (Internal use only)\nGetIBAN\nReturns IBAN based on given country code and BBAN. If invalid name is given then this function returns empty string.\n\n \n\nSyntax\n\nGetIBAN(String str1,String str2)\n\nCategory\nSwift\nUsage\n\nThe following formula code returns true.\n\nGetIBAN(\"BE\", \"510-0075470-61\")==\"BE62510007547061\"\n\nGetPaperIBAN\nReturns paper form of the given ElectronicIBAN.\n\n \nSyntax\n\nGetPaperIBAN(String str1)\n\nCategory\nSwift\n\nUsage\nThe following formula code returns true.\n\nGetPaperIBAN(\"BE62510007547061\")==\"BE62 5100 0754 7061\"\n\nDeriveBICFromIBAN\nReturns BICPlusIBAN record for the given IBAN. The purpose is to derive the BIC from the IBAN. This can be useful in situations where the IBAN is present but the BIC is missing in a SEPA payment instruction. This function requires BICPlusIBAN resource in the runtime. If the directory is not available it returns null.\n\nLogic\n\nThe following logic is implemented:\n\n \n\n1.     Data extract\n\na.     From the IBAN to check, retrieve the country code (1st two characters of the IBAN)\n\nb.     In the IS file, find the record with the corresponding IBAN COUNTRY CODE\n\nc.     Use the fields BANK IDENTIFIER POSITION and IBAN NATIONAL ID LENGTH to find the start position and the length of the data to extract within the IBAN.\n\nd.     Apply these parameters to the IBAN to extract the IBAN NATIONAL ID.\n\n \n\n2.     Look-up\n\na.     In the BI file, look up the row by using in the search key the IBAN COUNTRY CODE and the UNIQUE IBAN NATIONAL ID containing values from the previous step.\n\nb.     In the retrieved record the BIC CODE and the BRANCH CODE provide the BIC of the account servicing      institution. The IBAN BIC CODE and the IBAN BRANCH CODE provide the BIC to be used together with the IBAN. For institutions not connected to SWIFT, the ROUTING BIC CODE and the ROUTING BRANCH CODE provide the BIC to be used for message routing purposes.\n\nThis function uses the BIC+IBAN directory for validation. If the directory is not available it returns empty string.\n\n\nSyntax\n\nDeriveBICFromIBAN(IBAN) \n\nCategory\nSwift\n\nUsage\n\nThe following formula code returns true.\n\nDeriveBICFromIBAN (\"DE32533800424510002321\")\n",
+        "chunk_size": 1132,
+        "chunk_index": 0,
+        "cut_type": "sentence_cut"
+      }
+    },
+    {
+      "id": "f4cae521-fe1a-549a-9035-d140b9f71aa0",
+      "label": "bic directory",
+      "props": {
+        "name": "bic directory",
+        "type": "Entity",
+        "created_at": 1762422571033,
+        "updated_at": 1762422571033,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "A resource used for retrieving information related to BIC."
+      }
+    },
+    {
+      "id": "5738daf3-a818-53de-95ca-f6dbb285a02d",
+      "label": "directory",
+      "props": {
+        "name": "directory",
+        "type": "EntityType",
+        "created_at": 1762422571032,
+        "updated_at": 1762422571032,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "directory"
+      }
+    },
+    {
+      "id": "60542ef9-4abc-5860-a75b-6a9d25d026e6",
+      "label": "bankdirectoryplus",
+      "props": {
+        "name": "bankdirectoryplus",
+        "type": "Entity",
+        "created_at": 1762422571034,
+        "updated_at": 1762422571034,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "A directory used to get BIC and IBAN information."
+      }
+    },
+    {
+      "id": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+      "label": "bic+iban directory",
+      "props": {
+        "name": "bic+iban directory",
+        "type": "Entity",
+        "created_at": 1762422571034,
+        "updated_at": 1762422571034,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "A directory that supports BIC and IBAN operations."
+      }
+    },
+    {
+      "id": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+      "label": "getbicname",
+      "props": {
+        "name": "getbicname",
+        "type": "Entity",
+        "created_at": 1762422571035,
+        "updated_at": 1762422571035,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Returns the name of specified BIC."
+      }
+    },
+    {
+      "id": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+      "label": "function",
+      "props": {
+        "name": "function",
+        "type": "EntityType",
+        "created_at": 1762422571035,
+        "updated_at": 1762422571035,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "function"
+      }
+    },
+    {
+      "id": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+      "label": "getbicinfo",
+      "props": {
+        "name": "getbicinfo",
+        "type": "Entity",
+        "created_at": 1762422571036,
+        "updated_at": 1762422571036,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Returns the BIC Info object for the given BIC."
+      }
+    },
+    {
+      "id": "7cc5c9be-6d80-55bb-bf46-2648bd496df8",
+      "label": "getiban",
+      "props": {
+        "name": "getiban",
+        "type": "Entity",
+        "created_at": 1762422571036,
+        "updated_at": 1762422571036,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Returns IBAN based on country code and BBAN."
+      }
+    },
+    {
+      "id": "1b31b8c5-86a6-58ff-8b9b-6c45b21bdfa6",
+      "label": "getpaperiban",
+      "props": {
+        "name": "getpaperiban",
+        "type": "Entity",
+        "created_at": 1762422571037,
+        "updated_at": 1762422571037,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Returns paper form of the given Electronic IBAN."
+      }
+    },
+    {
+      "id": "d13171d0-6293-50ee-9d33-fe7df657c7cf",
+      "label": "derivebicfromiban",
+      "props": {
+        "name": "derivebicfromiban",
+        "type": "Entity",
+        "created_at": 1762422571037,
+        "updated_at": 1762422571037,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Derives BIC from the given IBAN."
+      }
+    },
+    {
+      "id": "56470898-cf85-5f9e-8063-dad39c200142",
+      "label": "swift",
+      "props": {
+        "name": "swift",
+        "type": "Entity",
+        "created_at": 1762422571039,
+        "updated_at": 1762422571039,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "A category listing functions related to BIC and IBAN operations."
+      }
+    },
+    {
+      "id": "41637813-9982-58ca-817f-c2700cdc8e3a",
+      "label": "category",
+      "props": {
+        "name": "category",
+        "type": "EntityType",
+        "created_at": 1762422571038,
+        "updated_at": 1762422571038,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "category"
+      }
+    },
+    {
+      "id": "750bc74b-4c46-5108-9dff-2a518e3f0536",
+      "label": "text_54bb1e66a1ef3c7d79d68f4221e9f2b2",
+      "props": {
+        "name": "text_54bb1e66a1ef3c7d79d68f4221e9f2b2",
+        "type": "TextDocument",
+        "created_at": 1762422564399,
+        "updated_at": 1762422564399,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "raw_data_location": "file://D:\\VS_Code\\knowledge_graph\\cognee_repo\\cognee\\cognee\\.data_storage\\text_54bb1e66a1ef3c7d79d68f4221e9f2b2.txt",
+        "external_metadata": "{}",
+        "mime_type": "text/plain"
+      }
+    },
+    {
+      "id": "5daadcc6-e569-591b-a273-611466f2db81",
+      "label": "5daadcc6-e569-591b-a273-611466f2db81",
+      "props": {
+        "name": "",
+        "type": "TextSummary",
+        "created_at": 1762422577491,
+        "updated_at": 1762422577491,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "text"
+          ]
+        },
+        "belongs_to_set": null,
+        "text": "GetBICName fetches a BIC name, returning an empty string if invalid, using available directories like BankDirectoryPlus, BIC+IBAN, or BIC directory. Returns null if no directory is accessible."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "5daadcc6-e569-591b-a273-611466f2db81",
+      "target": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "relation": "made_from",
+      "props": {
+        "source_node_id": "5daadcc6-e569-591b-a273-611466f2db81",
+        "target_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "relationship_name": "made_from",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "target": "f4cae521-fe1a-549a-9035-d140b9f71aa0",
+      "relation": "contains",
+      "props": {
+        "source_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "target_node_id": "f4cae521-fe1a-549a-9035-d140b9f71aa0",
+        "relationship_name": "contains",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+      "target": "f4cae521-fe1a-549a-9035-d140b9f71aa0",
+      "relation": "uses_directory",
+      "props": {
+        "relationship_name": "uses_directory",
+        "source_node_id": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+        "target_node_id": "f4cae521-fe1a-549a-9035-d140b9f71aa0",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+      "target": "f4cae521-fe1a-549a-9035-d140b9f71aa0",
+      "relation": "uses_directory",
+      "props": {
+        "relationship_name": "uses_directory",
+        "source_node_id": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+        "target_node_id": "f4cae521-fe1a-549a-9035-d140b9f71aa0",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "f4cae521-fe1a-549a-9035-d140b9f71aa0",
+      "target": "5738daf3-a818-53de-95ca-f6dbb285a02d",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "f4cae521-fe1a-549a-9035-d140b9f71aa0",
+        "target_node_id": "5738daf3-a818-53de-95ca-f6dbb285a02d",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "60542ef9-4abc-5860-a75b-6a9d25d026e6",
+      "target": "5738daf3-a818-53de-95ca-f6dbb285a02d",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "60542ef9-4abc-5860-a75b-6a9d25d026e6",
+        "target_node_id": "5738daf3-a818-53de-95ca-f6dbb285a02d",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+      "target": "5738daf3-a818-53de-95ca-f6dbb285a02d",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+        "target_node_id": "5738daf3-a818-53de-95ca-f6dbb285a02d",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "target": "60542ef9-4abc-5860-a75b-6a9d25d026e6",
+      "relation": "contains",
+      "props": {
+        "source_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "target_node_id": "60542ef9-4abc-5860-a75b-6a9d25d026e6",
+        "relationship_name": "contains",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+      "target": "60542ef9-4abc-5860-a75b-6a9d25d026e6",
+      "relation": "uses_directory",
+      "props": {
+        "relationship_name": "uses_directory",
+        "source_node_id": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+        "target_node_id": "60542ef9-4abc-5860-a75b-6a9d25d026e6",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+      "target": "60542ef9-4abc-5860-a75b-6a9d25d026e6",
+      "relation": "uses_directory",
+      "props": {
+        "relationship_name": "uses_directory",
+        "source_node_id": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+        "target_node_id": "60542ef9-4abc-5860-a75b-6a9d25d026e6",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "target": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+      "relation": "contains",
+      "props": {
+        "source_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "target_node_id": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+        "relationship_name": "contains",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+      "target": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+      "relation": "uses_directory",
+      "props": {
+        "relationship_name": "uses_directory",
+        "source_node_id": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+        "target_node_id": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+      "target": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+      "relation": "uses_directory",
+      "props": {
+        "relationship_name": "uses_directory",
+        "source_node_id": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+        "target_node_id": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "d13171d0-6293-50ee-9d33-fe7df657c7cf",
+      "target": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+      "relation": "uses_directory",
+      "props": {
+        "relationship_name": "uses_directory",
+        "source_node_id": "d13171d0-6293-50ee-9d33-fe7df657c7cf",
+        "target_node_id": "5deea7cf-e4e6-5859-bb3c-96b715607ba4",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "target": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+      "relation": "contains",
+      "props": {
+        "source_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "target_node_id": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+        "relationship_name": "contains",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+      "target": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "1971ee15-d171-52c5-8ba0-7914dbe6ba28",
+        "target_node_id": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+      "target": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+        "target_node_id": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "7cc5c9be-6d80-55bb-bf46-2648bd496df8",
+      "target": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "7cc5c9be-6d80-55bb-bf46-2648bd496df8",
+        "target_node_id": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "1b31b8c5-86a6-58ff-8b9b-6c45b21bdfa6",
+      "target": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "1b31b8c5-86a6-58ff-8b9b-6c45b21bdfa6",
+        "target_node_id": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "d13171d0-6293-50ee-9d33-fe7df657c7cf",
+      "target": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "d13171d0-6293-50ee-9d33-fe7df657c7cf",
+        "target_node_id": "b54cb288-bc07-52e3-a04b-2e5bb9da7150",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "target": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+      "relation": "contains",
+      "props": {
+        "source_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "target_node_id": "a0c3cfc8-1d07-5b8a-986e-af849f2dcb74",
+        "relationship_name": "contains",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "target": "7cc5c9be-6d80-55bb-bf46-2648bd496df8",
+      "relation": "contains",
+      "props": {
+        "source_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "target_node_id": "7cc5c9be-6d80-55bb-bf46-2648bd496df8",
+        "relationship_name": "contains",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "target": "1b31b8c5-86a6-58ff-8b9b-6c45b21bdfa6",
+      "relation": "contains",
+      "props": {
+        "source_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "target_node_id": "1b31b8c5-86a6-58ff-8b9b-6c45b21bdfa6",
+        "relationship_name": "contains",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "target": "d13171d0-6293-50ee-9d33-fe7df657c7cf",
+      "relation": "contains",
+      "props": {
+        "source_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "target_node_id": "d13171d0-6293-50ee-9d33-fe7df657c7cf",
+        "relationship_name": "contains",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "target": "56470898-cf85-5f9e-8063-dad39c200142",
+      "relation": "contains",
+      "props": {
+        "source_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "target_node_id": "56470898-cf85-5f9e-8063-dad39c200142",
+        "relationship_name": "contains",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "7cc5c9be-6d80-55bb-bf46-2648bd496df8",
+      "target": "56470898-cf85-5f9e-8063-dad39c200142",
+      "relation": "belongs_to_category",
+      "props": {
+        "relationship_name": "belongs_to_category",
+        "source_node_id": "7cc5c9be-6d80-55bb-bf46-2648bd496df8",
+        "target_node_id": "56470898-cf85-5f9e-8063-dad39c200142",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "1b31b8c5-86a6-58ff-8b9b-6c45b21bdfa6",
+      "target": "56470898-cf85-5f9e-8063-dad39c200142",
+      "relation": "belongs_to_category",
+      "props": {
+        "relationship_name": "belongs_to_category",
+        "source_node_id": "1b31b8c5-86a6-58ff-8b9b-6c45b21bdfa6",
+        "target_node_id": "56470898-cf85-5f9e-8063-dad39c200142",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "d13171d0-6293-50ee-9d33-fe7df657c7cf",
+      "target": "56470898-cf85-5f9e-8063-dad39c200142",
+      "relation": "belongs_to_category",
+      "props": {
+        "relationship_name": "belongs_to_category",
+        "source_node_id": "d13171d0-6293-50ee-9d33-fe7df657c7cf",
+        "target_node_id": "56470898-cf85-5f9e-8063-dad39c200142",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "56470898-cf85-5f9e-8063-dad39c200142",
+      "target": "41637813-9982-58ca-817f-c2700cdc8e3a",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "56470898-cf85-5f9e-8063-dad39c200142",
+        "target_node_id": "41637813-9982-58ca-817f-c2700cdc8e3a",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    },
+    {
+      "source": "6233cd3e-1869-5329-a026-9741186ba09a",
+      "target": "750bc74b-4c46-5108-9dff-2a518e3f0536",
+      "relation": "is_part_of",
+      "props": {
+        "source_node_id": "6233cd3e-1869-5329-a026-9741186ba09a",
+        "target_node_id": "750bc74b-4c46-5108-9dff-2a518e3f0536",
+        "relationship_name": "is_part_of",
+        "updated_at": "2025-11-06 09:49:38"
+      }
+    }
+  ]
+}

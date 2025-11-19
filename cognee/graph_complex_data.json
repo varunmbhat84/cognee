@@ -1,0 +1,1321 @@
+{
+  "nodes": [
+    {
+      "id": "b09fdeb9-2357-59d7-87bf-52d225400321",
+      "label": "apollo microgrid",
+      "props": {
+        "name": "apollo microgrid",
+        "type": "Entity",
+        "created_at": 1762838338788,
+        "updated_at": 1762838338788,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Microgrid project in Portsville"
+      }
+    },
+    {
+      "id": "29c0d211-0d39-579f-bf45-c7a78394c9aa",
+      "label": "project",
+      "props": {
+        "name": "project",
+        "type": "EntityType",
+        "created_at": 1762838338786,
+        "updated_at": 1762838338786,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "project"
+      }
+    },
+    {
+      "id": "e2808326-59a1-5cee-9e05-3a8eb20ec703",
+      "label": "portsville",
+      "props": {
+        "name": "portsville",
+        "type": "Entity",
+        "created_at": 1762838338791,
+        "updated_at": 1762838338791,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Location of Apollo Microgrid project"
+      }
+    },
+    {
+      "id": "19dd7d4d-a966-5ed5-82a0-6ae377761a29",
+      "label": "location",
+      "props": {
+        "name": "location",
+        "type": "EntityType",
+        "created_at": 1762838338789,
+        "updated_at": 1762838338789,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "location"
+      }
+    },
+    {
+      "id": "f4ff98c5-4380-54a0-8b47-4a0d89780ac2",
+      "label": "battery banks",
+      "props": {
+        "name": "battery banks",
+        "type": "Entity",
+        "created_at": 1762838338796,
+        "updated_at": 1762838338796,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Installed to stabilise local renewable supply in Apollo Microgrid"
+      }
+    },
+    {
+      "id": "97fcf94f-91ae-5dc3-b17c-48e8a30bbc87",
+      "label": "equipment",
+      "props": {
+        "name": "equipment",
+        "type": "EntityType",
+        "created_at": 1762838338793,
+        "updated_at": 1762838338793,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "equipment"
+      }
+    },
+    {
+      "id": "c8756ac3-bf0a-5f87-9eb4-10f605121c76",
+      "label": "engineers",
+      "props": {
+        "name": "engineers",
+        "type": "Entity",
+        "created_at": 1762838338800,
+        "updated_at": 1762838338800,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Observed voltage drift during evening peak hours after initial commissioning"
+      }
+    },
+    {
+      "id": "d072ba0f-e1a9-58bf-9974-e1802adc8134",
+      "label": "person",
+      "props": {
+        "name": "person",
+        "type": "EntityType",
+        "created_at": 1762838338798,
+        "updated_at": 1762838338798,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "person"
+      }
+    },
+    {
+      "id": "e25b45f9-7835-5383-9303-61ce54e9ec59",
+      "label": "voltage drift",
+      "props": {
+        "name": "voltage drift",
+        "type": "Entity",
+        "created_at": 1762838338804,
+        "updated_at": 1762838338804,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Occurred during evening peak hours after initial commissioning"
+      }
+    },
+    {
+      "id": "54c17410-0d01-5596-be63-17324d8dc8f5",
+      "label": "issue",
+      "props": {
+        "name": "issue",
+        "type": "EntityType",
+        "created_at": 1762838338802,
+        "updated_at": 1762838338802,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "issue"
+      }
+    },
+    {
+      "id": "5b59c038-188a-5930-b3ed-791ce712c05a",
+      "label": "inverter firmware v2.0",
+      "props": {
+        "name": "inverter firmware v2.0",
+        "type": "Entity",
+        "created_at": 1762838338807,
+        "updated_at": 1762838338807,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Initially used in Apollo Microgrid project"
+      }
+    },
+    {
+      "id": "2d66edc2-1e14-55ab-8304-680b514a597a",
+      "label": "software",
+      "props": {
+        "name": "software",
+        "type": "EntityType",
+        "created_at": 1762838338805,
+        "updated_at": 1762838338805,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "software"
+      }
+    },
+    {
+      "id": "20f7b51e-cbc9-5fca-ba54-f6749c12b4a2",
+      "label": "timing mismatch",
+      "props": {
+        "name": "timing mismatch",
+        "type": "Entity",
+        "created_at": 1762838338809,
+        "updated_at": 1762838338809,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Caused voltage drift due to inverter firmware v2.0"
+      }
+    },
+    {
+      "id": "1cba0771-428e-5a0d-9a0e-3d1ca459ec5d",
+      "label": "dr. laila mendes",
+      "props": {
+        "name": "dr. laila mendes",
+        "type": "Entity",
+        "created_at": 1762838338816,
+        "updated_at": 1762838338816,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Lead systems integrator"
+      }
+    },
+    {
+      "id": "c126aed4-71aa-5185-babc-231ca1b6862e",
+      "label": "inverter firmware v1.8",
+      "props": {
+        "name": "inverter firmware v1.8",
+        "type": "Entity",
+        "created_at": 1762838338817,
+        "updated_at": 1762838338817,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Recommended rollback by Dr. Laila Mendes"
+      }
+    },
+    {
+      "id": "ff74ad2a-ae2b-5fd9-8a8c-c949841654bf",
+      "label": "parametric patch",
+      "props": {
+        "name": "parametric patch",
+        "type": "Entity",
+        "created_at": 1762838338821,
+        "updated_at": 1762838338821,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Proposed by Dr. Laila Mendes to synchronize real-time clocks without a full rollback"
+      }
+    },
+    {
+      "id": "6d5b99fa-4c7b-5db9-9b6f-49efde08e24b",
+      "label": "solution",
+      "props": {
+        "name": "solution",
+        "type": "EntityType",
+        "created_at": 1762838338819,
+        "updated_at": 1762838338819,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "solution"
+      }
+    },
+    {
+      "id": "14a6a9a8-7b5e-5583-a733-cd89a7e4c7c2",
+      "label": "soltron",
+      "props": {
+        "name": "soltron",
+        "type": "Entity",
+        "created_at": 1762838338824,
+        "updated_at": 1762838338824,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Delivered 120 inverters"
+      }
+    },
+    {
+      "id": "174b7ac1-3992-5709-bd9c-c8e64ae8f4a9",
+      "label": "vendor",
+      "props": {
+        "name": "vendor",
+        "type": "EntityType",
+        "created_at": 1762838338823,
+        "updated_at": 1762838338823,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "vendor"
+      }
+    },
+    {
+      "id": "14299198-01b2-5a3b-9631-72d2d10432af",
+      "label": "firmware-induced grid instability",
+      "props": {
+        "name": "firmware-induced grid instability",
+        "type": "Entity",
+        "created_at": 1762838338827,
+        "updated_at": 1762838338827,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Excluded from warranty by SOLTRON"
+      }
+    },
+    {
+      "id": "8bef72c2-f6a1-5b5d-a8ba-572426e72003",
+      "label": "ticket #4559",
+      "props": {
+        "name": "ticket #4559",
+        "type": "Entity",
+        "created_at": 1762838338831,
+        "updated_at": 1762838338831,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Flagged five inverters with abnormal telemetry"
+      }
+    },
+    {
+      "id": "9b7e14ae-ed35-54d1-813d-87a274869ebf",
+      "label": "record",
+      "props": {
+        "name": "record",
+        "type": "EntityType",
+        "created_at": 1762838338830,
+        "updated_at": 1762838338830,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "record"
+      }
+    },
+    {
+      "id": "62b6e4df-e1ec-501f-ab5c-a1f98849abb9",
+      "label": "abnormal telemetry",
+      "props": {
+        "name": "abnormal telemetry",
+        "type": "Entity",
+        "created_at": 1762838338833,
+        "updated_at": 1762838338833,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Detected in five inverters with overlapping serial numbers in batch B-13"
+      }
+    },
+    {
+      "id": "b7aab0b4-b8d3-5ebd-a876-b26a44ea47cd",
+      "label": "customer complaint",
+      "props": {
+        "name": "customer complaint",
+        "type": "Entity",
+        "created_at": 1762838338834,
+        "updated_at": 1762838338834,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Reported flicker and equipment trips in Block-C on 2023-07-20"
+      }
+    },
+    {
+      "id": "9c8594cb-706d-5c29-b0f0-597020973b7a",
+      "label": "contactors",
+      "props": {
+        "name": "contactors",
+        "type": "Entity",
+        "created_at": 1762838338837,
+        "updated_at": 1762838338837,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Noisy contactor replaced by technician Suresh"
+      }
+    },
+    {
+      "id": "13f44c13-0944-5ea5-b593-8e51b5b4070d",
+      "label": "inverter network",
+      "props": {
+        "name": "inverter network",
+        "type": "Entity",
+        "created_at": 1762838338841,
+        "updated_at": 1762838338841,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Reset by technician Suresh"
+      }
+    },
+    {
+      "id": "cce04b5b-507b-5025-82c8-5555a1b8e8ff",
+      "label": "system",
+      "props": {
+        "name": "system",
+        "type": "EntityType",
+        "created_at": 1762838338839,
+        "updated_at": 1762838338839,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "system"
+      }
+    },
+    {
+      "id": "6adf42fc-5c04-5567-ba56-8696a44f03a0",
+      "label": "consensus-based sync protocol",
+      "props": {
+        "name": "consensus-based sync protocol",
+        "type": "Entity",
+        "created_at": 1762838338845,
+        "updated_at": 1762838338845,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Used by control algorithm for heartbeat messages synchronization"
+      }
+    },
+    {
+      "id": "874f716e-1954-53de-9acf-909d23605d7b",
+      "label": "protocol",
+      "props": {
+        "name": "protocol",
+        "type": "EntityType",
+        "created_at": 1762838338843,
+        "updated_at": 1762838338843,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "protocol"
+      }
+    },
+    {
+      "id": "380b25a9-f1ea-50a2-b272-ea89b98e8d5e",
+      "label": "telemetry",
+      "props": {
+        "name": "telemetry",
+        "type": "Entity",
+        "created_at": 1762838338850,
+        "updated_at": 1762838338850,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Shows occasional latency bursts during storms"
+      }
+    },
+    {
+      "id": "4ed5a0c7-2efb-52d1-9734-06a8ba225c94",
+      "label": "data",
+      "props": {
+        "name": "data",
+        "type": "EntityType",
+        "created_at": 1762838338848,
+        "updated_at": 1762838338848,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "data"
+      }
+    },
+    {
+      "id": "438311ee-40ac-5a98-844c-96face4cf04a",
+      "label": "maintenance log",
+      "props": {
+        "name": "maintenance log",
+        "type": "Entity",
+        "created_at": 1762838338851,
+        "updated_at": 1762838338852,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Notes of substation transformer overload on 2023-06-30"
+      }
+    },
+    {
+      "id": "96916cd6-c0c1-54de-98af-b132e376df55",
+      "label": "harmonic resonance",
+      "props": {
+        "name": "harmonic resonance",
+        "type": "Entity",
+        "created_at": 1762838338853,
+        "updated_at": 1762838338853,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Caused substation transformer overload"
+      }
+    },
+    {
+      "id": "bfabd471-c2c8-5aa7-b0a8-6b41cfdef3ec",
+      "label": "substation transformer",
+      "props": {
+        "name": "substation transformer",
+        "type": "Entity",
+        "created_at": 1762838338856,
+        "updated_at": 1762838338856,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Overloaded on 2023-06-30 due to harmonic resonance"
+      }
+    },
+    {
+      "id": "d89944b2-0766-526b-a74e-a474e59f9b56",
+      "label": "reactive compensation",
+      "props": {
+        "name": "reactive compensation",
+        "type": "Entity",
+        "created_at": 1762838338858,
+        "updated_at": 1762838338858,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Shifted to phase B"
+      }
+    },
+    {
+      "id": "8eb628f9-9d1f-5c2c-8a57-fd39fef5cfba",
+      "label": "cost analysis",
+      "props": {
+        "name": "cost analysis",
+        "type": "Entity",
+        "created_at": 1762838338862,
+        "updated_at": 1762838338862,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Downtime cost analysis for Portsville microgrid"
+      }
+    },
+    {
+      "id": "e38ef254-20f3-5b3c-b7dd-fbec6b664168",
+      "label": "insurance claims",
+      "props": {
+        "name": "insurance claims",
+        "type": "Entity",
+        "created_at": 1762838338865,
+        "updated_at": 1762838338865,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Pushed by extended outages"
+      }
+    },
+    {
+      "id": "dd08040d-a33e-5307-974d-a5802bfac13e",
+      "label": "finance department",
+      "props": {
+        "name": "finance department",
+        "type": "Entity",
+        "created_at": 1762838338869,
+        "updated_at": 1762838338869,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Required root-cause report before approving firmware upgrades"
+      }
+    },
+    {
+      "id": "d3d7b6b4-9b0d-52e8-9e09-a9e9cf4b5a4d",
+      "label": "organization",
+      "props": {
+        "name": "organization",
+        "type": "EntityType",
+        "created_at": 1762838338867,
+        "updated_at": 1762838338867,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "organization"
+      }
+    },
+    {
+      "id": "b9b41c36-c217-5317-b62b-6e0418965a3e",
+      "label": "earlier lab study (2021)",
+      "props": {
+        "name": "earlier lab study (2021)",
+        "type": "Entity",
+        "created_at": 1762838338879,
+        "updated_at": 1762838338879,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "Showed that tighter clock synchronization reduces desync events by 78%"
+      }
+    },
+    {
+      "id": "96c859b6-e408-58e5-9be8-92bb84908325",
+      "label": "study",
+      "props": {
+        "name": "study",
+        "type": "EntityType",
+        "created_at": 1762838338873,
+        "updated_at": 1762838338873,
+        "ontology_valid": false,
+        "version": 1,
+        "topological_rank": 0,
+        "metadata": {
+          "index_fields": [
+            "name"
+          ]
+        },
+        "belongs_to_set": null,
+        "description": "study"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "b09fdeb9-2357-59d7-87bf-52d225400321",
+      "target": "29c0d211-0d39-579f-bf45-c7a78394c9aa",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "b09fdeb9-2357-59d7-87bf-52d225400321",
+        "target_node_id": "29c0d211-0d39-579f-bf45-c7a78394c9aa",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "b09fdeb9-2357-59d7-87bf-52d225400321",
+      "target": "e2808326-59a1-5cee-9e05-3a8eb20ec703",
+      "relation": "located_in",
+      "props": {
+        "relationship_name": "located_in",
+        "source_node_id": "b09fdeb9-2357-59d7-87bf-52d225400321",
+        "target_node_id": "e2808326-59a1-5cee-9e05-3a8eb20ec703",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "e2808326-59a1-5cee-9e05-3a8eb20ec703",
+      "target": "19dd7d4d-a966-5ed5-82a0-6ae377761a29",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "e2808326-59a1-5cee-9e05-3a8eb20ec703",
+        "target_node_id": "19dd7d4d-a966-5ed5-82a0-6ae377761a29",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "b09fdeb9-2357-59d7-87bf-52d225400321",
+      "target": "f4ff98c5-4380-54a0-8b47-4a0d89780ac2",
+      "relation": "utilizes",
+      "props": {
+        "relationship_name": "utilizes",
+        "source_node_id": "b09fdeb9-2357-59d7-87bf-52d225400321",
+        "target_node_id": "f4ff98c5-4380-54a0-8b47-4a0d89780ac2",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "f4ff98c5-4380-54a0-8b47-4a0d89780ac2",
+      "target": "97fcf94f-91ae-5dc3-b17c-48e8a30bbc87",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "f4ff98c5-4380-54a0-8b47-4a0d89780ac2",
+        "target_node_id": "97fcf94f-91ae-5dc3-b17c-48e8a30bbc87",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "9c8594cb-706d-5c29-b0f0-597020973b7a",
+      "target": "97fcf94f-91ae-5dc3-b17c-48e8a30bbc87",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "9c8594cb-706d-5c29-b0f0-597020973b7a",
+        "target_node_id": "97fcf94f-91ae-5dc3-b17c-48e8a30bbc87",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "bfabd471-c2c8-5aa7-b0a8-6b41cfdef3ec",
+      "target": "97fcf94f-91ae-5dc3-b17c-48e8a30bbc87",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "bfabd471-c2c8-5aa7-b0a8-6b41cfdef3ec",
+        "target_node_id": "97fcf94f-91ae-5dc3-b17c-48e8a30bbc87",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "c8756ac3-bf0a-5f87-9eb4-10f605121c76",
+      "target": "d072ba0f-e1a9-58bf-9974-e1802adc8134",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "c8756ac3-bf0a-5f87-9eb4-10f605121c76",
+        "target_node_id": "d072ba0f-e1a9-58bf-9974-e1802adc8134",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "1cba0771-428e-5a0d-9a0e-3d1ca459ec5d",
+      "target": "d072ba0f-e1a9-58bf-9974-e1802adc8134",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "1cba0771-428e-5a0d-9a0e-3d1ca459ec5d",
+        "target_node_id": "d072ba0f-e1a9-58bf-9974-e1802adc8134",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "c8756ac3-bf0a-5f87-9eb4-10f605121c76",
+      "target": "e25b45f9-7835-5383-9303-61ce54e9ec59",
+      "relation": "observed",
+      "props": {
+        "relationship_name": "observed",
+        "source_node_id": "c8756ac3-bf0a-5f87-9eb4-10f605121c76",
+        "target_node_id": "e25b45f9-7835-5383-9303-61ce54e9ec59",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "e25b45f9-7835-5383-9303-61ce54e9ec59",
+      "target": "54c17410-0d01-5596-be63-17324d8dc8f5",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "e25b45f9-7835-5383-9303-61ce54e9ec59",
+        "target_node_id": "54c17410-0d01-5596-be63-17324d8dc8f5",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "20f7b51e-cbc9-5fca-ba54-f6749c12b4a2",
+      "target": "54c17410-0d01-5596-be63-17324d8dc8f5",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "20f7b51e-cbc9-5fca-ba54-f6749c12b4a2",
+        "target_node_id": "54c17410-0d01-5596-be63-17324d8dc8f5",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "14299198-01b2-5a3b-9631-72d2d10432af",
+      "target": "54c17410-0d01-5596-be63-17324d8dc8f5",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "14299198-01b2-5a3b-9631-72d2d10432af",
+        "target_node_id": "54c17410-0d01-5596-be63-17324d8dc8f5",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "62b6e4df-e1ec-501f-ab5c-a1f98849abb9",
+      "target": "54c17410-0d01-5596-be63-17324d8dc8f5",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "62b6e4df-e1ec-501f-ab5c-a1f98849abb9",
+        "target_node_id": "54c17410-0d01-5596-be63-17324d8dc8f5",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "b7aab0b4-b8d3-5ebd-a876-b26a44ea47cd",
+      "target": "54c17410-0d01-5596-be63-17324d8dc8f5",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "b7aab0b4-b8d3-5ebd-a876-b26a44ea47cd",
+        "target_node_id": "54c17410-0d01-5596-be63-17324d8dc8f5",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "96916cd6-c0c1-54de-98af-b132e376df55",
+      "target": "54c17410-0d01-5596-be63-17324d8dc8f5",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "96916cd6-c0c1-54de-98af-b132e376df55",
+        "target_node_id": "54c17410-0d01-5596-be63-17324d8dc8f5",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "e38ef254-20f3-5b3c-b7dd-fbec6b664168",
+      "target": "54c17410-0d01-5596-be63-17324d8dc8f5",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "e38ef254-20f3-5b3c-b7dd-fbec6b664168",
+        "target_node_id": "54c17410-0d01-5596-be63-17324d8dc8f5",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "20f7b51e-cbc9-5fca-ba54-f6749c12b4a2",
+      "target": "5b59c038-188a-5930-b3ed-791ce712c05a",
+      "relation": "due_to",
+      "props": {
+        "relationship_name": "due_to",
+        "source_node_id": "20f7b51e-cbc9-5fca-ba54-f6749c12b4a2",
+        "target_node_id": "5b59c038-188a-5930-b3ed-791ce712c05a",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "5b59c038-188a-5930-b3ed-791ce712c05a",
+      "target": "2d66edc2-1e14-55ab-8304-680b514a597a",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "5b59c038-188a-5930-b3ed-791ce712c05a",
+        "target_node_id": "2d66edc2-1e14-55ab-8304-680b514a597a",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "c126aed4-71aa-5185-babc-231ca1b6862e",
+      "target": "2d66edc2-1e14-55ab-8304-680b514a597a",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "c126aed4-71aa-5185-babc-231ca1b6862e",
+        "target_node_id": "2d66edc2-1e14-55ab-8304-680b514a597a",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "e25b45f9-7835-5383-9303-61ce54e9ec59",
+      "target": "20f7b51e-cbc9-5fca-ba54-f6749c12b4a2",
+      "relation": "caused_by",
+      "props": {
+        "relationship_name": "caused_by",
+        "source_node_id": "e25b45f9-7835-5383-9303-61ce54e9ec59",
+        "target_node_id": "20f7b51e-cbc9-5fca-ba54-f6749c12b4a2",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "1cba0771-428e-5a0d-9a0e-3d1ca459ec5d",
+      "target": "c126aed4-71aa-5185-babc-231ca1b6862e",
+      "relation": "recommend_rollback",
+      "props": {
+        "relationship_name": "recommend_rollback",
+        "source_node_id": "1cba0771-428e-5a0d-9a0e-3d1ca459ec5d",
+        "target_node_id": "c126aed4-71aa-5185-babc-231ca1b6862e",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "1cba0771-428e-5a0d-9a0e-3d1ca459ec5d",
+      "target": "ff74ad2a-ae2b-5fd9-8a8c-c949841654bf",
+      "relation": "proposed",
+      "props": {
+        "relationship_name": "proposed",
+        "source_node_id": "1cba0771-428e-5a0d-9a0e-3d1ca459ec5d",
+        "target_node_id": "ff74ad2a-ae2b-5fd9-8a8c-c949841654bf",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "ff74ad2a-ae2b-5fd9-8a8c-c949841654bf",
+      "target": "6d5b99fa-4c7b-5db9-9b6f-49efde08e24b",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "ff74ad2a-ae2b-5fd9-8a8c-c949841654bf",
+        "target_node_id": "6d5b99fa-4c7b-5db9-9b6f-49efde08e24b",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "d89944b2-0766-526b-a74e-a474e59f9b56",
+      "target": "6d5b99fa-4c7b-5db9-9b6f-49efde08e24b",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "d89944b2-0766-526b-a74e-a474e59f9b56",
+        "target_node_id": "6d5b99fa-4c7b-5db9-9b6f-49efde08e24b",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "14a6a9a8-7b5e-5583-a733-cd89a7e4c7c2",
+      "target": "174b7ac1-3992-5709-bd9c-c8e64ae8f4a9",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "14a6a9a8-7b5e-5583-a733-cd89a7e4c7c2",
+        "target_node_id": "174b7ac1-3992-5709-bd9c-c8e64ae8f4a9",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "14a6a9a8-7b5e-5583-a733-cd89a7e4c7c2",
+      "target": "14299198-01b2-5a3b-9631-72d2d10432af",
+      "relation": "warranty_excludes",
+      "props": {
+        "relationship_name": "warranty_excludes",
+        "source_node_id": "14a6a9a8-7b5e-5583-a733-cd89a7e4c7c2",
+        "target_node_id": "14299198-01b2-5a3b-9631-72d2d10432af",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "8bef72c2-f6a1-5b5d-a8ba-572426e72003",
+      "target": "9b7e14ae-ed35-54d1-813d-87a274869ebf",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "8bef72c2-f6a1-5b5d-a8ba-572426e72003",
+        "target_node_id": "9b7e14ae-ed35-54d1-813d-87a274869ebf",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "438311ee-40ac-5a98-844c-96face4cf04a",
+      "target": "9b7e14ae-ed35-54d1-813d-87a274869ebf",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "438311ee-40ac-5a98-844c-96face4cf04a",
+        "target_node_id": "9b7e14ae-ed35-54d1-813d-87a274869ebf",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "8eb628f9-9d1f-5c2c-8a57-fd39fef5cfba",
+      "target": "9b7e14ae-ed35-54d1-813d-87a274869ebf",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "8eb628f9-9d1f-5c2c-8a57-fd39fef5cfba",
+        "target_node_id": "9b7e14ae-ed35-54d1-813d-87a274869ebf",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "8bef72c2-f6a1-5b5d-a8ba-572426e72003",
+      "target": "62b6e4df-e1ec-501f-ab5c-a1f98849abb9",
+      "relation": "flagged_issue",
+      "props": {
+        "relationship_name": "flagged_issue",
+        "source_node_id": "8bef72c2-f6a1-5b5d-a8ba-572426e72003",
+        "target_node_id": "62b6e4df-e1ec-501f-ab5c-a1f98849abb9",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "b7aab0b4-b8d3-5ebd-a876-b26a44ea47cd",
+      "target": "9c8594cb-706d-5c29-b0f0-597020973b7a",
+      "relation": "caused_noisy",
+      "props": {
+        "relationship_name": "caused_noisy",
+        "source_node_id": "b7aab0b4-b8d3-5ebd-a876-b26a44ea47cd",
+        "target_node_id": "9c8594cb-706d-5c29-b0f0-597020973b7a",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "b7aab0b4-b8d3-5ebd-a876-b26a44ea47cd",
+      "target": "13f44c13-0944-5ea5-b593-8e51b5b4070d",
+      "relation": "interrupted",
+      "props": {
+        "relationship_name": "interrupted",
+        "source_node_id": "b7aab0b4-b8d3-5ebd-a876-b26a44ea47cd",
+        "target_node_id": "13f44c13-0944-5ea5-b593-8e51b5b4070d",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "13f44c13-0944-5ea5-b593-8e51b5b4070d",
+      "target": "cce04b5b-507b-5025-82c8-5555a1b8e8ff",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "13f44c13-0944-5ea5-b593-8e51b5b4070d",
+        "target_node_id": "cce04b5b-507b-5025-82c8-5555a1b8e8ff",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "6adf42fc-5c04-5567-ba56-8696a44f03a0",
+      "target": "874f716e-1954-53de-9acf-909d23605d7b",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "6adf42fc-5c04-5567-ba56-8696a44f03a0",
+        "target_node_id": "874f716e-1954-53de-9acf-909d23605d7b",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "13f44c13-0944-5ea5-b593-8e51b5b4070d",
+      "target": "380b25a9-f1ea-50a2-b272-ea89b98e8d5e",
+      "relation": "reported_latency_bursts",
+      "props": {
+        "relationship_name": "reported_latency_bursts",
+        "source_node_id": "13f44c13-0944-5ea5-b593-8e51b5b4070d",
+        "target_node_id": "380b25a9-f1ea-50a2-b272-ea89b98e8d5e",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "b9b41c36-c217-5317-b62b-6e0418965a3e",
+      "target": "380b25a9-f1ea-50a2-b272-ea89b98e8d5e",
+      "relation": "noted_desync_reduction",
+      "props": {
+        "relationship_name": "noted_desync_reduction",
+        "source_node_id": "b9b41c36-c217-5317-b62b-6e0418965a3e",
+        "target_node_id": "380b25a9-f1ea-50a2-b272-ea89b98e8d5e",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "380b25a9-f1ea-50a2-b272-ea89b98e8d5e",
+      "target": "4ed5a0c7-2efb-52d1-9734-06a8ba225c94",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "380b25a9-f1ea-50a2-b272-ea89b98e8d5e",
+        "target_node_id": "4ed5a0c7-2efb-52d1-9734-06a8ba225c94",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "438311ee-40ac-5a98-844c-96face4cf04a",
+      "target": "96916cd6-c0c1-54de-98af-b132e376df55",
+      "relation": "recorded_issue",
+      "props": {
+        "relationship_name": "recorded_issue",
+        "source_node_id": "438311ee-40ac-5a98-844c-96face4cf04a",
+        "target_node_id": "96916cd6-c0c1-54de-98af-b132e376df55",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "96916cd6-c0c1-54de-98af-b132e376df55",
+      "target": "bfabd471-c2c8-5aa7-b0a8-6b41cfdef3ec",
+      "relation": "caused_overload",
+      "props": {
+        "relationship_name": "caused_overload",
+        "source_node_id": "96916cd6-c0c1-54de-98af-b132e376df55",
+        "target_node_id": "bfabd471-c2c8-5aa7-b0a8-6b41cfdef3ec",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "bfabd471-c2c8-5aa7-b0a8-6b41cfdef3ec",
+      "target": "d89944b2-0766-526b-a74e-a474e59f9b56",
+      "relation": "required_solution",
+      "props": {
+        "relationship_name": "required_solution",
+        "source_node_id": "bfabd471-c2c8-5aa7-b0a8-6b41cfdef3ec",
+        "target_node_id": "d89944b2-0766-526b-a74e-a474e59f9b56",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "8eb628f9-9d1f-5c2c-8a57-fd39fef5cfba",
+      "target": "e38ef254-20f3-5b3c-b7dd-fbec6b664168",
+      "relation": "highlighted",
+      "props": {
+        "relationship_name": "highlighted",
+        "source_node_id": "8eb628f9-9d1f-5c2c-8a57-fd39fef5cfba",
+        "target_node_id": "e38ef254-20f3-5b3c-b7dd-fbec6b664168",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "8eb628f9-9d1f-5c2c-8a57-fd39fef5cfba",
+      "target": "dd08040d-a33e-5307-974d-a5802bfac13e",
+      "relation": "reported_to",
+      "props": {
+        "relationship_name": "reported_to",
+        "source_node_id": "8eb628f9-9d1f-5c2c-8a57-fd39fef5cfba",
+        "target_node_id": "dd08040d-a33e-5307-974d-a5802bfac13e",
+        "ontology_valid": false
+      }
+    },
+    {
+      "source": "dd08040d-a33e-5307-974d-a5802bfac13e",
+      "target": "d3d7b6b4-9b0d-52e8-9e09-a9e9cf4b5a4d",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "dd08040d-a33e-5307-974d-a5802bfac13e",
+        "target_node_id": "d3d7b6b4-9b0d-52e8-9e09-a9e9cf4b5a4d",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    },
+    {
+      "source": "b9b41c36-c217-5317-b62b-6e0418965a3e",
+      "target": "96c859b6-e408-58e5-9be8-92bb84908325",
+      "relation": "is_a",
+      "props": {
+        "source_node_id": "b9b41c36-c217-5317-b62b-6e0418965a3e",
+        "target_node_id": "96c859b6-e408-58e5-9be8-92bb84908325",
+        "relationship_name": "is_a",
+        "updated_at": "2025-11-11 05:19:18"
+      }
+    }
+  ]
+}
